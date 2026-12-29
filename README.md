@@ -26,17 +26,17 @@ When claim details sit in one large flat file, it is hard to see financial expos
 ### 1. Executive Claims & Portfolio Overview
 Portfolio scale, financial exposure, regions, claim types and claim-to-premium ratio by driver age.
 
-![Executive overview](images/page-1.png)
+![Executive overview](page-1.png)
 
 ### 2. Fraud Pattern & SIU Investigation Intelligence
 Fraud-labelled patterns by policy age, driver age and police report, an animated settlement chart and an investigation watchlist.
 
-![Fraud intelligence](images/page-2.png)
+![Fraud intelligence](page-2.png)
 
 ### 3. Individual Claim Investigation Dossier (Drill-Through)
 One claim's status, financials, timeline, driver, vehicle and evidence.
 
-![Claim dossier](images/page-3.png)
+![Claim dossier](page-3.png)
 
 ## 🛠️ Method
 
@@ -81,10 +81,10 @@ DIVIDE(COALESCE([Fraud Labelled Claims], 0), [Total Claims])
 | File | What it is |
 |---|---|
 | [ClaimGuard_Report.pbix](ClaimGuard_Report.pbix) | Power BI report |
-| [data/claims_motor_25000k.csv](data/claims_motor_25000k.csv) | Original dataset (25,000 records, 36 attributes) |
-| [report/ClaimGuard_Project_Report.pdf](report/ClaimGuard_Project_Report.pdf) | Full project report |
-| [report/ClaimGuard_Dashboard.pdf](report/ClaimGuard_Dashboard.pdf) | The three dashboard pages |
-| `images/` | Page images used in this README |
+| [claims_motor_25000k.csv](claims_motor_25000k.csv) | Original dataset (25,000 records, 36 attributes) |
+| [ClaimGuard_Project_Report.pdf](ClaimGuard_Project_Report.pdf) | Full project report |
+| [ClaimGuard_Dashboard.pdf](ClaimGuard_Dashboard.pdf) | The three dashboard pages |
+| `page-1.png` to `page-3.png` | Page images used in this README |
 
 ## 🚀 How to Use
 
@@ -94,4 +94,4 @@ DIVIDE(COALESCE([Fraud Labelled Claims], 0), [Total Claims])
 
 ## 📄 Data Licence
 
-`claims_motor_25000k.csv` is from the [INSUREOS training data](https://huggingface.co/datasets/piyushptiwari/insureos-training-data) by piyushptiwari (Bytical AI) on Hugging Face, used under the Apache 2.0 licence (see [data/LICENSE-DATA.txt](data/LICENSE-DATA.txt)). The CSV is unmodified; the .pbix contains a cleaned and remodelled version.
+`claims_motor_25000k.csv` is from the [INSUREOS training data](https://huggingface.co/datasets/piyushptiwari/insureos-training-data) by piyushptiwari (Bytical AI) on Hugging Face, used under the Apache 2.0 licence (see [LICENSE-DATA.txt](LICENSE-DATA.txt)). The CSV is unmodified; the .pbix contains a cleaned and remodelled version.
