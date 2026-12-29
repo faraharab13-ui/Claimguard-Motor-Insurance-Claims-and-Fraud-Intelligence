@@ -1,27 +1,27 @@
-# 🛡️ ClaimGuard: Motor Insurance Claims & Fraud Intelligence
+# ClaimGuard: Motor Insurance Claims & Fraud Intelligence
 
 An end-to-end **Power BI solution** analysing **25,000 motor insurance claims** ($531.6M in claim amount) to monitor portfolio performance, track settlement speed and triage fraud indicators for management and the Special Investigations Unit (SIU).
 
-## 🎯 Business Problem
+## Business Problem
 
 When claim details sit in one large flat file, it is hard to see financial exposure, how long claims take, and which claims deserve a closer look. ClaimGuard helps users see where to look first. It does not prove or prevent fraud.
 
-## 📊 Key Metrics
+## Key Metrics
 
 | Total Claims | Settled | Total Premium | Claim Amount | Claim-to-Premium | Fraud-Labelled | Avg. Settlement |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **25,000** | **20,313** (81.3%) | **$47.7M** | **$531.6M** | **11.14** | **2,000** (8.0%) | **62.39 days** |
 
-### 🔍 Key Findings
+### Key Findings
 
 * **Early-policy concentration:** all fraud-labelled claims fall within the first 90 days of a policy (95.79% fraud rate for days 0–30, 53.72% for days 31–90, 0% after 90 days).
-* **Missing police reports:** claims without one are flagged about 5x as often (12.95% vs 2.46%).
+* **Missing police reports:** claims without one are flagged about five times as often (12.95% vs 2.46%).
 * **Exposure:** 2025 is the highest year (about $0.27bn). Regions range from $46M (Wales) to $50M (North East), and the 10 claim types are evenly split (9.60% to 10.24%).
 * **Drivers:** ages 25–40 have the highest claim-to-premium ratio (11.31); ages 18–24 have the highest fraud-labelled rate (8.48%).
 
 > **Data caveat:** the data is synthetic. "Fraud-labelled" reflects the dataset's `is_fraud` flag, not proven fraud.
 
-## 🖥️ Dashboard Walkthrough
+## Dashboard Walkthrough
 
 ### 1. Executive Claims & Portfolio Overview
 Portfolio scale, financial exposure, regions, claim types and claim-to-premium ratio by driver age.
@@ -38,7 +38,7 @@ One claim's status, financials, timeline, driver, vehicle and evidence.
 
 ![Claim dossier](page-3.png)
 
-## 🛠️ Method
+## Method
 
 ### Data preparation (Excel and Power Query)
 * **Staging:** data is cleaned in `Stg_Claims`; `Fact_Claims` and the dimension tables are references to it. `Stg_Claims` does not load into the model.
@@ -76,7 +76,7 @@ DIVIDE(COALESCE([Fraud Labelled Claims], 0), [Total Claims])
 * 1280×720 page backgrounds built in PowerPoint, with left navigation, slicer panel and card layout.
 * Custom JSON theme (Deep Navy, Slate Teal, Amber, Crimson).
 
-## 📂 Repository Contents
+## Repository Contents
 
 | File | What it is |
 |---|---|
@@ -86,12 +86,12 @@ DIVIDE(COALESCE([Fraud Labelled Claims], 0), [Total Claims])
 | [ClaimGuard_Dashboard.pdf](ClaimGuard_Dashboard.pdf) | The three dashboard pages |
 | `page-1.png` to `page-3.png` | Page images used in this README |
 
-## 🚀 How to Use
+## How to Use
 
 1. Download `ClaimGuard_Report.pbix` and open it in Power BI Desktop (free).
 2. Use the left-hand menu to move between pages.
-3. On page 2, right-click a `claim_id` in the Investigation Watchlist and choose **Drill through → Investigation File-Drill Through**.
+3. On page 2, right-click a `claim_id` in the Investigation Watchlist and choose **Drill through > Investigation File-Drill Through**.
 
-## 📄 Data Licence
+## Data Licence
 
 `claims_motor_25000k.csv` is from the [INSUREOS training data](https://huggingface.co/datasets/piyushptiwari/insureos-training-data) by piyushptiwari (Bytical AI) on Hugging Face, used under the Apache 2.0 licence (see [LICENSE-DATA.txt](LICENSE-DATA.txt)). The CSV is unmodified; the .pbix contains a cleaned and remodelled version.
